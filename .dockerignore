@@ -1,0 +1,8 @@
+.git
+.dart_tool
+build
+android
+ios
+web
+test
+*.iml
