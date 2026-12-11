@@ -76,7 +76,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
       BackendProfileExtractionService(
         baseUrl: const String.fromEnvironment(
           'AI_BACKEND_URL',
-          defaultValue: 'http://127.0.0.1:8787',
+          defaultValue: 'https://api-asistente-empleo-v2.blackriver-a7f203cc.francecentral.azurecontainerapps.io',
         ),
       );
 
